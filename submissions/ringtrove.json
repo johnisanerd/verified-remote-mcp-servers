@@ -1,0 +1,8 @@
+{
+  "name": "Ringtrove",
+  "url": "https://api.ringtrove.com/mcp",
+  "category": "Communication",
+  "site": "https://www.ringtrove.com/",
+  "auth": "OAuth",
+  "maintainer": "Ringtrove"
+}
